@@ -58,14 +58,14 @@ A hands-on ServiceNow ITSM configuration and incident management project demonst
 
 | 1. Created (`New`) | 2. Triaged (`In Progress` - Response SLA Met) |
 | :---: | :---: |
-| ![INC0010017 New](Images/03-incident-inc0010017-network/01-created-new.png) | ![INC0010017 In Progress](Images/03-incident-inc0010017-network/02-assigned-in-progress.png) |
+| ![INC0010017 New](images/03-incident-inc0010017-network/01-created-new.png) | ![INC0010017 In Progress](images/03-incident-inc0010017-network/02-assigned-in-progress.png) |
 
 | 3. `On Hold` (Resolution SLA Paused) | 4. Resolution Details (`Resolved`) |
 | :---: | :---: |
-| ![INC0010017 On Hold](Images/03-incident-inc0010017-network/03-on-hold-sla-paused.png) | ![INC0010017 Resolution Info](Images/03-incident-inc0010017-network/04-resolution-info.png) |
+| ![INC0010017 On Hold](images/03-incident-inc0010017-network/03-on-hold-sla-paused.png) | ![INC0010017 Resolution Info](images/03-incident-inc0010017-network/04-resolution-info.png) |
 
 **5. Full Activity Audit Trail & Completed SLAs**
-![INC0010017 Activity Notes](Images/03-incident-inc0010017-network/05-activity-notes-completed.png)
+![INC0010017 Activity Notes](images/03-incident-inc0010017-network/05-activity-notes-completed.png)
 
 ---
 
