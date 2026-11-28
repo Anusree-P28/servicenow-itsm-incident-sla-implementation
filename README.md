@@ -18,7 +18,7 @@ A hands-on ServiceNow ITSM configuration and incident management project demonst
 
 | Role Assignment (`itil`) | Group Roster (8 Members) |
 | :---: | :---: |
-| ![Group Roles](Images/01-group-access/group-roles-itil.png) | ![Group Members](Images/01-group-access/group-members.png) |
+| ![Group Roles](images/01-group-access/group-roles-itil.png) | ![Group Members](images/01-group-access/group-members.png) |
 
 ---
 
@@ -33,17 +33,17 @@ A hands-on ServiceNow ITSM configuration and incident management project demonst
 ### Response SLA Configuration (Start / Pause / Stop)
 | Start Condition | Pause Condition | Stop Condition |
 | :---: | :---: | :---: |
-| ![Response SLA Start](Images/02-sla-definitions/response-sla-start.png) | ![Response SLA Pause](Images/02-sla-definitions/response-sla-pause.png) | ![Response SLA Stop](Images/02-sla-definitions/response-sla-stop.png) |
+| ![Response SLA Start](Images/02-sla-definitions/response-sla-start.png) | ![Response SLA Stop](images/02-sla-definitions/response-sla-stop.png) |
 
 ### Resolution SLA Configuration (Start / Pause / Stop)
 | Start Condition | Pause Condition | Stop Condition |
 | :---: | :---: | :---: |
-| ![Resolution SLA Start](Images/02-sla-definitions/resolution-sla-start.png) | ![Resolution SLA Pause](Images/02-sla-definitions/resolution-sla-pause.png) | ![Resolution SLA Stop](Images/02-sla-definitions/resolution-sla-stop.png) |
+| ![Resolution SLA Start](Images/02-sla-definitions/resolution-sla-start.png) | ![Resolution SLA Pause](images/02-sla-definitions/resolution-sla-pause.png) | ![Resolution SLA Stop](images/02-sla-definitions/resolution-sla-stop.png) |
 
 ### Priority 1 SLA Configuration (Start / Pause / Stop)
 | Start Condition | Pause Condition | Stop Condition |
 | :---: | :---: | :---: |
-| ![Priority 1 SLA Start](Images/02-sla-definitions/p1-sla-start.png) | ![Priority 1 SLA Pause](Images/02-sla-definitions/p1-sla-pause.png) | ![Priority 1 SLA Stop](Images/02-sla-definitions/p1-sla-stop.png) |
+| ![Priority 1 SLA Start](images/02-sla-definitions/p1-sla-start.png) | ![Priority 1 SLA Pause](images/02-sla-definitions/p1-sla-pause.png) | ![Priority 1 SLA Stop](images/02-sla-definitions/p1-sla-stop.png) |
 
 ---
 
@@ -80,11 +80,11 @@ A hands-on ServiceNow ITSM configuration and incident management project demonst
 
 | 1. Initial Triage (`3 - Moderate`) | 2. Escalated (`1 - Critical` - SLA Switch) |
 | :---: | :---: |
-| ![INC0010023 In Progress](Images/04-incident-inc0010023-windows-escalation/01-assigned-in-progress.png) | ![INC0010023 Escalated](Images/04-incident-inc0010023-windows-escalation/02-escalated-p1-sla-switch.png) |
+| ![INC0010023 In Progress](images/04-incident-inc0010023-windows-escalation/01-assigned-in-progress.png) | ![INC0010023 Escalated](images/04-incident-inc0010023-windows-escalation/02-escalated-p1-sla-switch.png) |
 
 | 3. Resolution Details (`Resolved`) | 4. Full Activity & SLA Audit Trail |
 | :---: | :---: |
-| ![INC0010023 Resolution](Images/04-incident-inc0010023-windows-escalation/03-resolution-info.png) | ![INC0010023 Notes](Images/04-incident-inc0010023-windows-escalation/04-activity-notes-completed.png) |
+| ![INC0010023 Resolution](images/04-incident-inc0010023-windows-escalation/03-resolution-info.png) | ![INC0010023 Notes](images/04-incident-inc0010023-windows-escalation/04-activity-notes-completed.png) |
 
 ---
 
