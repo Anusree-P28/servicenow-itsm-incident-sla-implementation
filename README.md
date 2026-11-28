@@ -33,7 +33,7 @@ A hands-on ServiceNow ITSM configuration and incident management project demonst
 ### Response SLA Configuration (Start / Pause / Stop)
 | Start Condition | Pause Condition |
 | :---: | :---: |
-| ![Response SLA Start](images/02-sla-definitions/response-sla-start.png) | ![Response SLA Stop](images/02-sla-definitions/response-sla-stop.png/ |
+| ![Response SLA Start](images/02-sla-definitions/response-sla-start.png) | ![Response SLA Stop](images/02-sla-definitions/response-sla-stop.png) |
 
 ### Resolution SLA Configuration (Start / Pause / Stop)
 | Start Condition | Pause Condition | Stop Condition |
