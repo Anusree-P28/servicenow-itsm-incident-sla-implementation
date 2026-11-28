@@ -31,9 +31,9 @@ A hands-on ServiceNow ITSM configuration and incident management project demonst
 | **Priority 1 SLA** | Resolution | 1 Hour | `Active = true` AND `Priority = 1 - Critical` | Pause: `State = On Hold`<br>Resume: `State != On Hold` | `State = Resolved` | **Retroactive Start** (Created) + **Retroactive Pause**; cancels if start conditions are not met |
 
 ### Response SLA Configuration (Start / Pause / Stop)
-| Start Condition | Pause Condition | Stop Condition |
-| :---: | :---: | :---: |
-| ![Response SLA Start](images/02-sla-definitions/response-sla-start.png) | ![Response SLA Stop](images/02-sla-definitions/response-sla-stop.png) |
+| Start Condition | Pause Condition |
+| :---: | :---: |
+| ![Response SLA Start](images/02-sla-definitions/response-sla-start.png) | ![Response SLA Stop](images/02-sla-definitions/response-sla-definitions/ |
 
 ### Resolution SLA Configuration (Start / Pause / Stop)
 | Start Condition | Pause Condition | Stop Condition |
